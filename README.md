@@ -1,6 +1,6 @@
 # Hey, I'm Faiz
 
-**Full-Stack Software Engineer** based in Kuala Lumpur, Malaysia.
+**Senior Full-Stack Software Engineer** based in Kuala Lumpur, Malaysia.
 
 I build web and mobile applications end to end: frontend UI, backend systems, enterprise integrations, and the CI/CD and cloud infrastructure they run on.
 
@@ -25,7 +25,7 @@ I build web and mobile applications end to end: frontend UI, backend systems, en
 
 ## Developer Tooling
 
-**[Claude Code Blueprint](https://github.com/faizkhairi/claude-code-blueprint)** is a framework-agnostic reference architecture for Claude Code. **70+ stars**, 20+ forks, featured in [Awesome Claude Code Toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) (2,600+ stars). 12 agents, 19 skills, 15 hooks, 6 rules. A blueprint to learn from and adapt.
+**[Claude Code Blueprint](https://github.com/faizkhairi/claude-code-blueprint)** is a framework-agnostic reference architecture for Claude Code, listed in [Awesome Claude Code Toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit). 12 agents, 20 skills, 19 hooks, 6 rules. A blueprint to learn from and adapt.
 
 ## What I Work On
 
@@ -94,11 +94,11 @@ Starter templates I use to bootstrap new projects. Each one is a starting point,
 
 | Template | Stack | Use Case |
 |----------|-------|----------|
-| [nuxt-boilerplate](https://github.com/faizkhairi/nuxt-boilerplate) | Nuxt 3.11 + Vue 3 + Prisma + Auth + Shadcn-vue | Vue SSR apps |
-| [next-boilerplate](https://github.com/faizkhairi/next-boilerplate) | Next.js 15 + React + Prisma + NextAuth + Shadcn | React SSR apps |
+| [nuxt-boilerplate](https://github.com/faizkhairi/nuxt-boilerplate) | Nuxt 4 + Vue 3 + Prisma + Auth + Shadcn-vue | Vue SSR apps |
+| [next-boilerplate](https://github.com/faizkhairi/next-boilerplate) | Next.js 16 + React + Prisma + NextAuth + Shadcn | React SSR apps |
 | [expo-boilerplate](https://github.com/faizkhairi/expo-boilerplate) | Expo + React Native + Zustand + NativeWind | Mobile apps |
-| [vue-springboot-boilerplate](https://github.com/faizkhairi/vue-springboot-boilerplate) | Spring Boot 3.3 + Vue 3 + JWT + OpenAPI | Enterprise apps |
-| [laravel-boilerplate](https://github.com/faizkhairi/laravel-boilerplate) | Laravel 12 + Inertia.js + Vue 3 + RBAC | PHP apps |
+| [vue-springboot-boilerplate](https://github.com/faizkhairi/vue-springboot-boilerplate) | Spring Boot 4 + Vue 3 + JWT + OpenAPI | Enterprise apps |
+| [laravel-boilerplate](https://github.com/faizkhairi/laravel-boilerplate) | Laravel 13 + Inertia.js + Vue 3 + RBAC | PHP apps |
 
 ### Infrastructure
 
