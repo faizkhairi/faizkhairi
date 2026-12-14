@@ -25,7 +25,7 @@ I build web and mobile applications end to end: frontend UI, backend systems, en
 
 ## Developer Tooling
 
-**[Claude Code Blueprint](https://github.com/faizkhairi/claude-code-blueprint)** is a framework-agnostic reference architecture for Claude Code, listed in [Awesome Claude Code Toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit). 12 agents, 20 skills, 19 hooks, 6 rules. A blueprint to learn from and adapt.
+**[Claude Code Blueprint](https://github.com/faizkhairi/claude-code-blueprint)** is a framework-agnostic reference architecture for Claude Code, listed in [Awesome Claude Code Toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit). 12 agents, 21 skills, 19 hooks, 6 rules. A blueprint to learn from and adapt; its four guard hooks also install on their own as an optional Claude Code plugin.
 
 ## What I Work On
 
