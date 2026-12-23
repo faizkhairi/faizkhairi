@@ -25,7 +25,7 @@ npm: [fetch-backoff](https://www.npmjs.com/package/fetch-backoff), [@faizkhairi/
 - dify: typed Bedrock retrieval settings ([#34080](https://github.com/langgenius/dify/pull/34080))
 - wagmi: Nuxt ESM fix ([#5028](https://github.com/wevm/wagmi/pull/5028))
 - physical-ai-toolchain: Vitest coverage in Codecov ([#345](https://github.com/microsoft/physical-ai-toolchain/pull/345))
-- nusmods ([#4375](https://github.com/nusmodifications/nusmods/pull/4375)), sedekah-je ([#560](https://github.com/khrnchn/sedekah-je/pull/560)), servercn ([#56](https://github.com/AkkalDhami/servercn/pull/56)), Project-AI-MemoryCore ([#3](https://github.com/Kiyoraka/Project-AI-MemoryCore/pull/3), [#4](https://github.com/Kiyoraka/Project-AI-MemoryCore/pull/4))
+- nusmods ([#4375](https://github.com/nusmodifications/nusmods/pull/4375), [#4376](https://github.com/nusmodifications/nusmods/pull/4376)), eslint-stylistic ([#1389](https://github.com/eslint-stylistic/eslint-stylistic/pull/1389)), sedekah-je ([#560](https://github.com/khrnchn/sedekah-je/pull/560)), servercn ([#56](https://github.com/AkkalDhami/servercn/pull/56)), Project-AI-MemoryCore ([#3](https://github.com/Kiyoraka/Project-AI-MemoryCore/pull/3), [#4](https://github.com/Kiyoraka/Project-AI-MemoryCore/pull/4))
 
 ## Contact
 
