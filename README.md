@@ -15,7 +15,7 @@ I'm a senior full-stack engineer in Kuala Lumpur (TypeScript, Vue/Nuxt, NestJS, 
 
 ## Packages
 
-npm: [fetch-backoff](https://www.npmjs.com/package/fetch-backoff), [@faizkhairi/flatfile-js](https://www.npmjs.com/package/@faizkhairi/flatfile-js), [@faizkhairi/loadtest-cli](https://www.npmjs.com/package/@faizkhairi/loadtest-cli), [@faizkhairi/migra-cli](https://www.npmjs.com/package/@faizkhairi/migra-cli), [@faizkhairi/envguard](https://www.npmjs.com/package/@faizkhairi/envguard). PyPI: [file2md](https://pypi.org/project/file2md/). New npm releases publish from CI with provenance.
+npm: [fetch-backoff](https://www.npmjs.com/package/fetch-backoff), [@faizkhairi/flatfile-js](https://www.npmjs.com/package/@faizkhairi/flatfile-js), [@faizkhairi/loadtest-cli](https://www.npmjs.com/package/@faizkhairi/loadtest-cli), [@faizkhairi/migra-cli](https://www.npmjs.com/package/@faizkhairi/migra-cli), [@faizkhairi/envguard](https://www.npmjs.com/package/@faizkhairi/envguard). PyPI: [file2md](https://pypi.org/project/file2md/). fetch-backoff, flatfile-js, loadtest-cli and envguard publish from CI with npm provenance.
 
 ## Merged upstream work
 
@@ -25,7 +25,7 @@ npm: [fetch-backoff](https://www.npmjs.com/package/fetch-backoff), [@faizkhairi/
 - dify: typed Bedrock retrieval settings ([#34080](https://github.com/langgenius/dify/pull/34080))
 - sedekah-je: server-side QR extraction ([#560](https://github.com/khrnchn/sedekah-je/pull/560))
 - servercn: Prisma MySQL starter ([#56](https://github.com/AkkalDhami/servercn/pull/56))
-- project-ai-memorycore: reminders and decision log, plus cross-platform time detection ([#3](https://github.com/Kiyoraka/Project-AI-MemoryCore/pull/3), [#4](https://github.com/Kiyoraka/Project-AI-MemoryCore/pull/4))
+- Project-AI-MemoryCore: reminders and decision log, plus cross-platform time detection ([#3](https://github.com/Kiyoraka/Project-AI-MemoryCore/pull/3), [#4](https://github.com/Kiyoraka/Project-AI-MemoryCore/pull/4))
 - nusmods: Vercel build config ([#4375](https://github.com/nusmodifications/nusmods/pull/4375)) and scraper file logger ([#4376](https://github.com/nusmodifications/nusmods/pull/4376))
 - Smaller fixes: wagmi Nuxt ESM fix ([#5028](https://github.com/wevm/wagmi/pull/5028)), physical-ai-toolchain Vitest coverage in Codecov ([#345](https://github.com/microsoft/physical-ai-toolchain/pull/345)), eslint-stylistic migration guide ([#1389](https://github.com/eslint-stylistic/eslint-stylistic/pull/1389))
 
