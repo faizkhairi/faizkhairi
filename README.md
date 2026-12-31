@@ -1,6 +1,6 @@
 # Faiz Khairi
 
-I'm a senior full-stack engineer in Kuala Lumpur (TypeScript, Vue/Nuxt, NestJS, MySQL, AWS) with 4+ years of production work. At my job I build web systems end to end and run their CI/CD and AWS deployments. That work is in private repos, so this page lists my public projects and demos.
+I'm a full-stack engineer in Kuala Lumpur (TypeScript, Vue/Nuxt, NestJS, MySQL, AWS) with 4+ years of production work. At my job I build web systems end to end and run their CI/CD and AWS deployments. That work is in private repos, so this page lists my public projects and demos.
 
 ## Where to look
 
